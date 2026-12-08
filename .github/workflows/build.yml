@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -q ShonxCam_Android_Project_v0_1_0.zip
+      - run: unzip -q ShonxCam_Android_Project_v0.1.0.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
